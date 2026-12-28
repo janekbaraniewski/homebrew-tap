@@ -4,26 +4,26 @@
 class Openusage < Formula
   desc "Monitor your AI coding tool quotas from a single TUI dashboard"
   homepage "https://openusage.sh"
-  version "0.26.3"
+  version "0.27.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/janekbaraniewski/openusage/releases/download/v0.26.3/openusage_0.26.3_darwin_arm64.tar.gz"
-      sha256 "a50f0434b9dc41778f9f21d9accd6c9ab65d720bea82b9a89d49e7bd5fd8f107"
+      url "https://github.com/janekbaraniewski/openusage/releases/download/v0.27.0/openusage_0.27.0_darwin_arm64.tar.gz"
+      sha256 "6d861e331e4baeeb0d72dcc9d476efe676d376ba607e5b97bae4d9cf5b52a11c"
     else
-      url "https://github.com/janekbaraniewski/openusage/releases/download/v0.26.3/openusage_0.26.3_darwin_amd64.tar.gz"
-      sha256 "24d1983342889caeb1a27c327b88b0b206a5524ec58b08ce14e8e74623f44f81"
+      url "https://github.com/janekbaraniewski/openusage/releases/download/v0.27.0/openusage_0.27.0_darwin_amd64.tar.gz"
+      sha256 "3f1ef51957079fc67d9a8e4e49e8070aa3b50af0e0341f6912bcc67fe281811d"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/janekbaraniewski/openusage/releases/download/v0.26.3/openusage_0.26.3_linux_arm64.tar.gz"
-      sha256 "cf8ac7462d2c27278dec6a4931fc43035c2893f2ddf90be7c96360aea09b5e75"
+      url "https://github.com/janekbaraniewski/openusage/releases/download/v0.27.0/openusage_0.27.0_linux_arm64.tar.gz"
+      sha256 "76ac361a9b9ea279fb1e6973e282301289f67aaeba4d05e4bbda6b779cd857ee"
     else
-      url "https://github.com/janekbaraniewski/openusage/releases/download/v0.26.3/openusage_0.26.3_linux_amd64.tar.gz"
-      sha256 "171aae210ff93f423b0a7b6be276a1ccda2045c53ebe9db6362364b841225960"
+      url "https://github.com/janekbaraniewski/openusage/releases/download/v0.27.0/openusage_0.27.0_linux_amd64.tar.gz"
+      sha256 "835d0c397e1f3a7318227db1fe7dd7e38bffd5c4b2719c4280c01190dd26227c"
     end
   end
 
